@@ -1,0 +1,17 @@
+Issue ID,Issue Type,Summary,Description,Priority,Story Points,Parent,Sprint label
+1,Epic,EPIC 1: Customer Ordering Experience,"Enable customers to browse the menu, choose a coffee and size, and confirm an order on the touch screen.",High,,,
+2,Story,Story 1.1: Coffee Selection,"As a customer, I want to browse and select Espresso, Americano or Latte, so that I can choose my preferred beverage.",High,3,1,Sprint 1
+3,Story,Story 1.2: Size Selection,"As a customer, I want to choose Small or Large and see the price, so that I get the portion I want at a known price.",High,2,1,Sprint 1
+4,Story,Story 1.3: Order Summary,"As a customer, I want to review my coffee, size and total before paying, so that I can catch mistakes before I am charged.",High,3,1,Sprint 1
+5,Story,Story 1.4: Cancel Order,"As a customer, I want to cancel my order before paying, so that I can leave without being charged.",Medium,2,1,Sprint 2
+6,Epic,EPIC 2: Card Payment,Allow customers to pay securely by credit card through the payment gateway.,High,,,
+7,Story,Story 2.1: Pay by Credit Card,"As a customer, I want to pay with my credit card, so that I can complete my purchase without cash.",High,8,6,Sprint 1
+8,Story,Story 2.2: Retry Declined Payment,"As a customer, I want to try another card if mine is declined (max 2 attempts), so that a declined card does not end my order straight away.",Medium,3,6,Sprint 2
+9,Story,Story 2.3: Protect Card Data,"As a café owner, I want card numbers to be masked and never stored, so that customers are protected from fraud and we meet PCI-DSS.",High,5,6,Sprint 1
+10,Epic,EPIC 3: Receipt & Order Completion,Print an accurate receipt and handle printer problems so every paid order is traceable.,High,,,
+11,Story,Story 3.1: Print Receipt,"As a customer, I want a printed receipt with my order details, so that I have proof of purchase and an order number to collect my drink.",High,5,10,Sprint 2
+12,Story,Story 3.2: Printer Error Handling,"As a barista, I want to be alerted when the printer is out of paper, so that I can fix it while the customer still sees their order number.",Low,3,10,Sprint 2
+13,Epic,EPIC 4: Menu & Pricing Management,Store menu data and prices and let the café manager maintain them.,High,,,
+14,Story,Story 4.1: Store Menu Data,"As a café manager, I want the coffee types, sizes and prices stored in the kiosk, so that the screens always show the correct menu.",High,3,13,Sprint 1
+15,Story,Story 4.2: Update Prices,"As a café manager, I want to change the price of a coffee or size, so that price changes take effect without a software update.",Medium,5,13,Sprint 2
+16,Story,Story 4.3: Mark Item Unavailable,"As a café manager, I want to hide a coffee when an ingredient runs out, so that customers cannot order what we cannot make.",Low,2,13,Sprint 2
